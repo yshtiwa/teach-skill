@@ -27,7 +27,7 @@ learn in depth.
 Copy or symlink `skills/teach` into your skills folder:
 
 ```bash
-git clone https://github.com/<you>/teach-skill.git
+git clone https://github.com/yshtiwa/teach-skill.git
 ln -s "$PWD/teach-skill/skills/teach" ~/.claude/skills/teach
 ```
 
