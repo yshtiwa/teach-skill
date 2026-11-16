@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mean Is a Balance Point</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script src="../assets/lesson.js" defer></script>
+<script src="../assets/instrument.js" defer></script>
+<script src="../assets/pictures.js" defer></script>
+<script src="0001-pictures.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="course">Example lesson · shows the shape every lesson follows</p>
+    <h1>The mean is a balance point</h1>
+    <p>One idea, rebuilt from zero with a picture, then practised by doing. Start with the Basics tab.</p>
+  </header>
+
+  <div class="tabbar" data-tabs>
+    <button data-panel="basics">Basics in pictures</button>
+    <button data-panel="write">Write + mark</button>
+    <button data-panel="drill">Drill</button>
+  </div>
+
+  <div class="tabpanel" data-panel="basics">
+    <div class="bstep">
+      <h3><span class="num">1</span> Why we need one number for "the middle"</h3>
+      <p>Five friends split a bill. They paid 2, 4, 4, 5 and 10. If everyone had paid the same, how much would
+        each have paid? That fair share is what the <b>mean</b> is: the total divided by how many there are.</p>
+      <div class="sayback"><b>Say it back</b>The mean is the total shared out equally.</div>
+    </div>
+    <div class="bstep">
+      <h3><span class="num">2</span> The picture: a see-saw</h3>
+      <p>Put each payment on a plank as a weight. The mean is the one place you can put the pivot so the plank
+        balances. Drag the pivot until it does.</p>
+      <div data-w="balance"></div>
+      <p>A <b>deviation</b> is how far a value is from the mean. The plank balances exactly when the deviations
+        to the left add up to the deviations to the right.</p>
+      <div class="sayback"><b>Say it back</b>The deviations from the mean always add up to zero.</div>
+    </div>
+    <div class="bstep">
+      <h3><span class="num">3</span> Which way does it move?</h3>
+      <div class="tw"><table>
+        <thead><tr><th>Change</th><th>What happens to the mean</th></tr></thead>
+        <tbody>
+          <tr><td>One value gets bigger</td><td>The mean goes up, by that increase divided by n.</td></tr>
+          <tr><td>A very large value is added</td><td>The mean is pulled toward it, more than the median is.</td></tr>
+        </tbody>
+      </table></div>
+      <p><b>Worked:</b> (2 + 4 + 4 + 5 + 10) / 5 = 25 / 5 = 5. Change the 10 to 20 and the mean rises by 10 / 5 = 2, to 7.</p>
+    </div>
+  </div>
+
+  <div class="tabpanel" data-panel="write">
+    <p data-sayit-tally></p>
+    <div class="sayit" data-id="ex-outlier" data-topic="Mean and outliers">
+      <span class="tag">Write it · 2 pts</span>
+      <p class="q">One of the five payments is changed from 10 to 100. Explain what happens to the mean and to the median, and why.</p>
+      <ul class="rubric">
+        <li data-pts="1" data-kw="mean.{0,60}(up|increase|rise|higher|23)">The mean goes up a lot (from 5 to 23), because every value counts in the total.</li>
+        <li data-pts="1" data-kw="median.{0,60}(same|unchanged|stay|4)">The median stays at 4, because it only depends on the middle value in order.</li>
+      </ul>
+      <div class="model">The mean goes up, from 5 to 23, because the mean uses the total and the total rose by 90. The median stays at 4, because it is the middle value when the payments are put in order, and the middle value did not change.</div>
+    </div>
+    <div class="exam">
+      <span class="tag">By hand</span>
+      <p class="stem">Scores: 3, 7, 8.</p>
+      <div class="part" data-answer="6" data-tol="0.001" data-fb="(3 + 7 + 8) / 3 = 18 / 3 = 6.">
+        <p class="q">(a) The mean.</p>
+        <div class="row"><input type="text" aria-label="Your answer"><button class="check" type="button">Check</button></div>
+        <p class="verdict"></p></div>
+      <div class="part" data-answer="0" data-tol="0.001" data-fb="−3 + 1 + 2 = 0. Deviations from the mean always sum to zero.">
+        <p class="q">(b) The sum of the three deviations from the mean.</p>
+        <div class="row"><input type="text" aria-label="Your answer"><button class="check" type="button">Check</button></div>
+        <p class="verdict"></p></div>
+    </div>
+  </div>
+
+  <div class="tabpanel" data-panel="drill">
+    <div class="quiz" data-quiz><p class="q">Every value in a list is increased by 3. The mean</p>
+      <button class="opt" data-fb="Each value moved, so the total moved, so the mean moved.">stays the same</button>
+      <button class="opt" data-correct data-fb="Right. The total rises by 3n, so the mean rises by 3.">goes up by 3</button>
+      <button class="opt" data-fb="That is the change in the total, not in the mean.">goes up by 3n</button>
+      <p class="fb"></p></div>
+  </div>
+</div>
+</body>
+</html>
