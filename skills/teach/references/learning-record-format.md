@@ -21,6 +21,7 @@ Write a record when:
 5. A lesson or prep page was built or rebuilt: record what it was built from, why it has the shape it has, and
    what was not verified.
 
-Do not write one for material that was merely covered.
+Do not write one for material that was merely covered. A record steers what to practise; it is never a reason to leave
+a term unexplained. The next lesson still starts from zero.
 
 Adapted from the `teach` skill in mattpocock/skills (MIT).

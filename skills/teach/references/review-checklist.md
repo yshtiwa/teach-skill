@@ -1,10 +1,10 @@
-# Fresh-eyes review
+# The author's review
 
-Do this as a separate pass after the page is built, ideally by an agent that did not build it and is given only
-the page, the brief and this list. Judge the page as the learner the night before the exam.
+The [cold read](cold-read.md) tests whether the page can be learned from. This list covers what a reader without sources
+cannot see: truth, scope, pictures and the exam. Do it before the cold read, with the sources open.
 
 **From zero**
-- [ ] Is there a basics section, first, and does it start below where the learner is?
+- [ ] Does each topic start from nothing, with no "as you remember"?
 - [ ] Pick five terms at random. Is each one drawn and explained before its first use anywhere on the page?
 
 **Pictures**

@@ -1,6 +1,19 @@
 # Exam prep
 
-One folder per assessment: `prep/<assessment>/`. Build in this order: brief, lesson page, sheet, mock.
+One folder per assessment: `prep/<assessment>/`. Build in this order: stakes, brief, lesson page, sheet, mock.
+
+## 0. What is at stake
+
+Run `python3 <skill>/scripts/stakes.py [course]` first. It reads the learner's real standing and lists the work that
+still decides the grade, biggest first. Use it three ways:
+
+- **Between courses:** say which assessment this time is worth most to, if two are close together.
+- **Within this one:** what it is worth, and any rule attached to it (a replaced midterm, a dropped quiz).
+- **On the page:** one plain line on the Start tab: what this assessment is worth and what it can still change.
+
+Letters are estimates and are always called that: the grade system gives none. `GRADES NOT READ` means unknown, not
+fine. Say so to the learner and fall back to `COURSE.md` weights and the graded papers. If the script cannot tell
+which parts are already graded, ask about the one that matters.
 
 ## 1. Evidence first
 
@@ -51,7 +64,7 @@ Rules for scope:
 ## 3. The page
 
 Follow [lesson rules](lesson-rules.md). Tabs: Start here (evidence, scope in and out, the plan for the time
-left) · Basics in pictures · The instructor's words (phrasebook and drills) · Write + mark · Mock · Your sheet.
+left) · one tab per topic (teach from zero, then drill) · The instructor's words · Mock · Your sheet.
 
 The plan on the Start tab is sized to the time that is actually left, and ends with sleep.
 
@@ -72,9 +85,10 @@ See [quiz rules](quiz-rules.md). Sheet before mock: sitting the mock with the sh
 ## 6. Before you hand it over
 
 - Every model answer run or recomputed.
-- `check_lesson.py` passes.
-- Every tab, reveal, check button and timer exercised in a browser; a screenshot of every picture looked at.
-- A fresh-eyes pass against the [review checklist](review-checklist.md).
+- A screenshot of every picture looked at.
+- Facts, scope and notation checked against the sources ([review checklist](review-checklist.md)).
+- The [cold read](cold-read.md) passed on this exact file.
+- `check_lesson.py` says PASS. A FAIL is never sent, also not the night before.
 - A message to the learner: where the page is, the order to work in, and what was not verified.
 
 ## 7. Afterwards

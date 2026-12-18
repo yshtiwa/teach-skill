@@ -9,18 +9,20 @@ learn in depth.
 ## What it does differently
 
 - **Pictures first, from zero.** Every lesson opens by rebuilding each term with a picture you can drag, even
-  terms from last week. Nothing is used before it is drawn.
+  terms from last week. Nothing is used before it is drawn, and it never asks your level.
 - **It teaches from your instructor's materials.** Scope, format, wording and notation come from what the
   instructor said and wrote, not from the model's general knowledge.
-- **You produce every answer before you see it.** Write-first boxes marked against a rubric, fill-in
+- **It teaches above the question, then you produce the answer.** Write-first boxes marked against a rubric, fill-in
   calculations, count tables, points to place on a picture.
 - **It learns from your graded papers.** Each one is read question by question and logged, and the next prep is
   rebuilt around where the marks actually went.
 - **Exam prep is a recipe:** evidence from your last paper, a sourced in-and-out scope, one section per study
   material the instructor named, a timed mock in the real format, and a cheat sheet with a worked number
   beside every formula.
-- **A checker and a fresh-eyes review** run before anything is handed over, and the hand-over says what was
-  not verified.
+- **A cold reader clears every page.** A separate agent that has seen only the finished page must be able to define
+  its terms, answer its questions and redo its calculations. Any miss sends the page back.
+- **It knows what is at stake.** If you have a grades script, exam prep is weighted to the work that still decides
+  the grade.
 
 ## Install
 
@@ -47,10 +49,13 @@ Then, in a folder you want to use as the workspace for one course:
 | `references/lesson-rules.md` | The eleven rules a lesson follows, each with its reason |
 | `references/exam-prep.md` | The prep recipe: brief, page, sheet, mock, checks |
 | `references/quiz-rules.md` | Multiple choice that cannot be guessed; how the mock is sat |
-| `references/review-checklist.md` | The fresh-eyes pass |
+| `references/cold-read.md` | The cold read: how it runs, what counts as a miss |
+| `references/review-checklist.md` | The author's check of facts, scope and pictures |
 | `references/*-format.md` | Workspace files: mission, course, grading patterns, learning records, resources, glossary |
 | `assets/` | Stylesheet, quiz and write-first engines, and `pictures.js` for interactive SVG pictures |
-| `scripts/check_lesson.py` | Static checks, including a pictures-first gate for prep pages |
+| `scripts/check_lesson.py` | The gate: format, every control clicked in Chrome, and a current cold-read pass |
+| `scripts/cold_read.py` | Prepares the reader's copy, judges the report, writes the record |
+| `scripts/stakes.py` | Optional: standing per course and the open weights, from your own `grades_report.py` |
 | `examples/` | A small lesson that shows the shape |
 
 ## Using it honestly
